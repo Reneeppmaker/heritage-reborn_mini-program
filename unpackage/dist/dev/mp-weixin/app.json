@@ -1,0 +1,63 @@
+{
+  "pages": [
+    "pages/splash/splash",
+    "pages/login/login",
+    "pages/index/index",
+    "pages/detail/detail",
+    "pages/story/story",
+    "pages/study/study",
+    "pages/mall/mall",
+    "pages/mine/mine",
+    "pages/mine/interact/info",
+    "pages/mine/trade/cart",
+    "pages/mine/trade/orders",
+    "pages/mine/trade/goods",
+    "pages/mine/trade/courses",
+    "pages/mine/trade/address",
+    "pages/mine/trade/orderDetail",
+    "pages/mine/trade/review",
+    "pages/mine/trade/publishGoods",
+    "pages/mine/trade/editGoods",
+    "pages/mine/trade/courseDetail",
+    "pages/mine/interact/favorites",
+    "pages/mine/interact/follow",
+    "pages/mine/interact/comments",
+    "pages/mine/interact/posts",
+    "pages/mine/interact/blessings",
+    "pages/mine/service/customerService",
+    "pages/mine/service/about",
+    "pages/mine/service/feedback",
+    "pages/mine/service/settings"
+  ],
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "遗脉新生",
+    "navigationBarBackgroundColor": "#d4af37",
+    "backgroundColor": "#f5f0e6"
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#d4af37",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/study/study",
+        "text": "学堂"
+      },
+      {
+        "pagePath": "pages/mall/mall",
+        "text": "商城"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

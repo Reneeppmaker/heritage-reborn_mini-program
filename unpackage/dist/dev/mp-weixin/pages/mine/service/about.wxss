@@ -1,0 +1,105 @@
+
+.container.data-v-e4cb9ca2 {
+  min-height: 100vh;
+  background: #F8F5F0;
+  padding: 40rpx 30rpx;
+}
+.logo-section.data-v-e4cb9ca2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40rpx;
+}
+.logo.data-v-e4cb9ca2 {
+  width: 140rpx;
+  height: 140rpx;
+  background: linear-gradient(135deg, #d4af37 0%, #b88d2e 100%);
+  border-radius: 32rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20rpx;
+  box-shadow: 0 12rpx 24rpx rgba(212, 175, 55, 0.3);
+}
+.logo-text.data-v-e4cb9ca2 {
+  font-size: 64rpx;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+.app-name.data-v-e4cb9ca2 {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #2C1A12;
+  margin-bottom: 8rpx;
+}
+.app-version.data-v-e4cb9ca2 {
+  font-size: 24rpx;
+  color: #B8A98C;
+}
+.card.data-v-e4cb9ca2 {
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.04);
+}
+.card-title.data-v-e4cb9ca2 {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #d4af37;
+  display: block;
+  margin-bottom: 20rpx;
+  padding-bottom: 16rpx;
+  border-bottom: 2rpx solid #F5F0E6;
+}
+.intro-text.data-v-e4cb9ca2 {
+  font-size: 28rpx;
+  color: #4A3A28;
+  line-height: 1.6;
+}
+.mission-item.data-v-e4cb9ca2 {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  padding: 16rpx 0;
+}
+.mission-icon.data-v-e4cb9ca2 {
+  font-size: 36rpx;
+}
+.mission-text.data-v-e4cb9ca2 {
+  font-size: 28rpx;
+  color: #2C1A12;
+}
+.contact-item.data-v-e4cb9ca2 {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  padding: 20rpx 0;
+  border-bottom: 2rpx solid #F5F0E6;
+}
+.contact-item.data-v-e4cb9ca2:last-child {
+  border-bottom: none;
+}
+.contact-icon.data-v-e4cb9ca2 {
+  font-size: 36rpx;
+}
+.contact-label.data-v-e4cb9ca2 {
+  font-size: 28rpx;
+  color: #8B7A66;
+  width: 120rpx;
+}
+.contact-value.data-v-e4cb9ca2 {
+  flex: 1;
+  font-size: 28rpx;
+  color: #2C1A12;
+}
+.copyright.data-v-e4cb9ca2 {
+  text-align: center;
+  padding: 40rpx 0 20rpx;
+}
+.copyright text.data-v-e4cb9ca2 {
+  font-size: 22rpx;
+  color: #CBBFAB;
+  display: block;
+  margin-bottom: 8rpx;
+}

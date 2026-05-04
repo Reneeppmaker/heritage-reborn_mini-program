@@ -1,0 +1,203 @@
+
+.container.data-v-2f026663 {
+  min-height: 100vh;
+  background: #F8F5F0;
+}
+.tabs.data-v-2f026663 {
+  display: flex;
+  background: #FFFFFF;
+  padding: 0 30rpx;
+  margin: 20rpx 30rpx;
+  border-radius: 16rpx;
+  width: calc(100% - 60rpx);
+  box-sizing: border-box;
+}
+.tab-item.data-v-2f026663 {
+  flex: 1;
+  text-align: center;
+  padding: 24rpx 0;
+  font-size: 28rpx;
+  color: #8B7A66;
+  position: relative;
+}
+.tab-item.active.data-v-2f026663 {
+  color: #d4af37;
+  font-weight: 600;
+}
+.tab-item.active.data-v-2f026663::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60rpx;
+  height: 4rpx;
+  background: #d4af37;
+  border-radius: 2rpx;
+}
+.comment-list.data-v-2f026663 {
+  padding: 0 30rpx;
+  height: calc(100vh - 180rpx);
+  width: 100%;
+  box-sizing: border-box;
+}
+.comment-item.data-v-2f026663, .pending-item.data-v-2f026663 {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  width: 100%;
+  box-sizing: border-box;
+}
+.comment-header.data-v-2f026663 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20rpx;
+  padding-bottom: 20rpx;
+  border-bottom: 2rpx solid #F5F0E6;
+}
+.product-info.data-v-2f026663 {
+  display: flex;
+  gap: 20rpx;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+.product-info image.data-v-2f026663 {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 12rpx;
+  background: #F5F0E6;
+}
+.product-details.data-v-2f026663 {
+  flex: 1;
+  mid-width:0;
+  overflow: hidden;
+}
+.product-name.data-v-2f026663 {
+  font-size: 28rpx;
+  font-weight: 500;
+  color: #2C1A12;
+  display: block;
+  margin-bottom: 8rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.product-price.data-v-2f026663 {
+  font-size: 24rpx;
+  color: #d4af37;
+}
+.comment-status.data-v-2f026663 {
+  font-size: 22rpx;
+  padding: 6rpx 16rpx;
+  border-radius: 20rpx;
+  background: #F5F0E6;
+  color: #8B7A66;
+}
+.comment-status.replied.data-v-2f026663 {
+  background: #E8F5E9;
+  color: #52c41a;
+}
+.rating.data-v-2f026663 {
+  margin-bottom: 16rpx;
+}
+.star.data-v-2f026663 {
+  font-size: 32rpx;
+  color: #FFD700;
+  margin-right: 4rpx;
+}
+.comment-text.data-v-2f026663 {
+  font-size: 28rpx;
+  color: #2C1A12;
+  line-height: 1.5;
+  display: block;
+  margin-bottom: 16rpx;
+  word-break: break-all;
+}
+.comment-images.data-v-2f026663 {
+  display: flex;
+  gap: 12rpx;
+  margin-bottom: 16rpx;
+}
+.comment-images image.data-v-2f026663 {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 8rpx;
+}
+.comment-time.data-v-2f026663 {
+  font-size: 22rpx;
+  color: #B8A98C;
+}
+.reply-box.data-v-2f026663 {
+  background: #F8F5F0;
+  padding: 16rpx;
+  border-radius: 12rpx;
+  margin: 16rpx 0;
+}
+.reply-label.data-v-2f026663 {
+  font-size: 24rpx;
+  color: #d4af37;
+  font-weight: 500;
+}
+.reply-text.data-v-2f026663 {
+  font-size: 24rpx;
+  color: #8B7A66;
+  margin-left: 12rpx;
+  word-break: break-all;
+}
+.comment-actions.data-v-2f026663 {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20rpx;
+  margin-top: 16rpx;
+}
+.action-btn.data-v-2f026663 {
+  background: none;
+  border: 2rpx solid #E8E0D4;
+  font-size: 24rpx;
+  color: #8B7A66;
+  padding: 8rpx 24rpx;
+  border-radius: 40rpx;
+  line-height: 1;
+}
+.pending-item.data-v-2f026663 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.comment-btn.data-v-2f026663 {
+  background: linear-gradient(135deg, #d4af37 0%, #b88d2e 100%);
+  color: #FFFFFF;
+  font-size: 24rpx;
+  padding: 16rpx 32rpx;
+  border-radius: 48rpx;
+  border: none;
+  margin: 0;
+  flex-shrink: 0;
+}
+.empty-state.data-v-2f026663 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120rpx 0;
+}
+.empty-icon.data-v-2f026663 {
+  font-size: 120rpx;
+  margin-bottom: 32rpx;
+  opacity: 0.5;
+}
+.empty-text.data-v-2f026663 {
+  font-size: 28rpx;
+  color: #B8A98C;
+  margin-bottom: 48rpx;
+}
+.explore-btn.data-v-2f026663 {
+  background: linear-gradient(135deg, #d4af37 0%, #b88d2e 100%);
+  color: #FFFFFF;
+  font-size: 28rpx;
+  padding: 20rpx 60rpx;
+  border-radius: 48rpx;
+  border: none;
+}

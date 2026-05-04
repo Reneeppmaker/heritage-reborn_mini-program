@@ -1,0 +1,138 @@
+
+.container.data-v-d70fe4e3 {
+  min-height: 100vh;
+  background: #F8F5F0;
+}
+.stats-bar.data-v-d70fe4e3 {
+  background: #FFFFFF;
+  padding: 20rpx 32rpx;
+  margin: 20rpx 30rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+  width: calc(100% - 60rpx);
+  box-sizing: border-box;
+}
+.stats-text.data-v-d70fe4e3 {
+  font-size: 26rpx;
+  color: #8B7A66;
+}
+.blessings-list.data-v-d70fe4e3 {
+  padding: 0 30rpx;
+  height: calc(100vh - 100rpx);
+  width: 100%;
+  box-sizing: border-box;
+}
+.blessing-item.data-v-d70fe4e3 {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.04);
+  width: 100%;
+  box-sizing: border-box;
+}
+.blessing-header.data-v-d70fe4e3 {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin-bottom: 16rpx;
+}
+.sender-avatar.data-v-d70fe4e3 {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  background: #F0E5D8;
+}
+.sender-info.data-v-d70fe4e3 {
+  flex: 1;
+  min-width: 0; 
+  overflow: hidden;
+}
+.sender-name.data-v-d70fe4e3 {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2C1A12;
+  display: block;
+  margin-bottom: 6rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.send-time.data-v-d70fe4e3 {
+  font-size: 22rpx;
+  color: #B8A98C;
+}
+.blessing-type.data-v-d70fe4e3 {
+  padding: 6rpx 16rpx;
+  border-radius: 20rpx;
+  font-size: 22rpx;
+}
+.blessing-type.artisan.data-v-d70fe4e3 {
+  background: #FEF5E6;
+  color: #d4af37;
+}
+.blessing-type.system.data-v-d70fe4e3 {
+  background: #E8F4FD;
+  color: #1890ff;
+}
+.blessing-content.data-v-d70fe4e3 {
+  margin-bottom: 16rpx;
+  padding: 16rpx;
+  background: #F8F5F0;
+  border-radius: 12rpx;
+}
+.blessing-text.data-v-d70fe4e3 {
+  font-size: 28rpx;
+  color: #4A3A28;
+  line-height: 1.5;
+  word-break: break-all;
+}
+.blessing-images.data-v-d70fe4e3 {
+  display: flex;
+  gap: 12rpx;
+  margin-top: 12rpx;
+}
+.blessing-images image.data-v-d70fe4e3 {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 8rpx;
+}
+.blessing-actions.data-v-d70fe4e3 {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 2rpx solid #F5F0E6;
+  padding-top: 16rpx;
+}
+.reply-btn.data-v-d70fe4e3 {
+  background: linear-gradient(135deg, #d4af37 0%, #b88d2e 100%);
+  color: #FFFFFF;
+  font-size: 24rpx;
+  padding: 12rpx 32rpx;
+  border-radius: 40rpx;
+  border: none;
+  margin: 0;
+}
+.replied-text.data-v-d70fe4e3 {
+  font-size: 24rpx;
+  color: #8B7A66;
+}
+.empty-state.data-v-d70fe4e3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120rpx 0;
+}
+.empty-icon.data-v-d70fe4e3 {
+  font-size: 120rpx;
+  margin-bottom: 32rpx;
+  opacity: 0.5;
+}
+.empty-text.data-v-d70fe4e3 {
+  font-size: 28rpx;
+  color: #B8A98C;
+  margin-bottom: 16rpx;
+}
+.empty-desc.data-v-d70fe4e3 {
+  font-size: 24rpx;
+  color: #CBBFAB;
+}

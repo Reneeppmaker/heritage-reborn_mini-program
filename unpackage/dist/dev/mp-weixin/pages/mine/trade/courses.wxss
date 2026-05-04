@@ -1,0 +1,109 @@
+
+.container.data-v-c8e13332 {
+  min-height: 100vh;
+  background: #F8F5F0;
+  padding: 20rpx 30rpx;
+}
+.progress-card.data-v-c8e13332 {
+  background: linear-gradient(135deg, #d4af37 0%, #b88d2e 100%);
+  border-radius: 24rpx;
+  padding: 32rpx;
+  margin-bottom: 30rpx;
+}
+.progress-title.data-v-c8e13332 {
+  font-size: 28rpx;
+  color: #fff;
+  opacity: 0.9;
+  display: block;
+  margin-bottom: 20rpx;
+}
+.progress-bar.data-v-c8e13332 {
+  background: rgba(255,255,255,0.3);
+  border-radius: 16rpx;
+  height: 16rpx;
+  overflow: hidden;
+}
+.progress-fill.data-v-c8e13332 {
+  background: #fff;
+  border-radius: 16rpx;
+  height: 100%;
+}
+.progress-text.data-v-c8e13332 {
+  font-size: 24rpx;
+  color: #fff;
+  display: block;
+  margin-top: 16rpx;
+}
+.course-list.data-v-c8e13332 {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+.course-item.data-v-c8e13332 {
+  background: #fff;
+  border-radius: 20rpx;
+  display: flex;
+  padding: 24rpx;
+  gap: 20rpx;
+}
+.course-img.data-v-c8e13332 {
+  width: 160rpx;
+  height: 160rpx;
+  border-radius: 16rpx;
+  background: #E6D5B8;
+  flex-shrink: 0;
+}
+.course-info.data-v-c8e13332 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+.course-name.data-v-c8e13332 {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2C241A;
+}
+.course-artist.data-v-c8e13332 {
+  font-size: 22rpx;
+  color: #d4af37;
+}
+.course-progress.data-v-c8e13332 {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin: 8rpx 0;
+}
+.progress-bar-small.data-v-c8e13332 {
+  flex: 1;
+  background: #F0E8DC;
+  border-radius: 10rpx;
+  height: 10rpx;
+  overflow: hidden;
+}
+.progress-fill-small.data-v-c8e13332 {
+  background: #d4af37;
+  border-radius: 10rpx;
+  height: 100%;
+}
+.progress-num.data-v-c8e13332 {
+  font-size: 22rpx;
+  color: #d4af37;
+  min-width: 50rpx;
+}
+.btn-continue.data-v-c8e13332, .btn-completed.data-v-c8e13332 {
+  font-size: 24rpx;
+  padding: 10rpx 0;
+  border-radius: 30rpx;
+  margin-top: 8rpx;
+  width: 160rpx;
+  text-align: center;
+}
+.btn-continue.data-v-c8e13332 {
+  background: #d4af37;
+  color: #fff;
+}
+.btn-completed.data-v-c8e13332 {
+  background: #f0f0f0;
+  color: #999;
+}

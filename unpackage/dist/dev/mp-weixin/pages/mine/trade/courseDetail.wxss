@@ -1,0 +1,258 @@
+
+.container.data-v-0b2a15ed {
+	min-height: 100vh;
+	background: #F8F5F0;
+	padding-bottom: 120rpx;
+}
+.video-section.data-v-0b2a15ed {
+	position: relative;
+	width: 100%;
+	height: 420rpx;
+	background: #333;
+}
+.course-cover.data-v-0b2a15ed {
+	width: 100%;
+	height: 100%;
+}
+.play-btn.data-v-0b2a15ed {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	width: 80rpx;
+	height: 80rpx;
+	background: rgba(0,0,0,0.6);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.play-icon.data-v-0b2a15ed {
+	font-size: 40rpx;
+	color: #fff;
+	margin-left: 8rpx;
+}
+.info-section.data-v-0b2a15ed {
+	background: #fff;
+	padding: 30rpx;
+	margin-bottom: 20rpx;
+}
+.course-name.data-v-0b2a15ed {
+	font-size: 36rpx;
+	font-weight: 600;
+	color: #2C241A;
+	display: block;
+	margin-bottom: 12rpx;
+}
+.course-artist.data-v-0b2a15ed {
+	font-size: 28rpx;
+	color: #d4af37;
+	display: block;
+	margin-bottom: 16rpx;
+}
+.course-stats.data-v-0b2a15ed {
+	display: flex;
+	gap: 30rpx;
+	margin-bottom: 20rpx;
+}
+.stat.data-v-0b2a15ed {
+	font-size: 24rpx;
+	color: #999;
+}
+.course-price.data-v-0b2a15ed {
+	margin-top: 10rpx;
+}
+.price.data-v-0b2a15ed {
+	font-size: 40rpx;
+	font-weight: 600;
+	color: #d4af37;
+}
+.free.data-v-0b2a15ed {
+	font-size: 32rpx;
+	font-weight: 600;
+	color: #52c41a;
+}
+.section-card.data-v-0b2a15ed {
+	background: #fff;
+	margin-bottom: 20rpx;
+	padding: 30rpx;
+}
+.section-title.data-v-0b2a15ed {
+	font-size: 30rpx;
+	font-weight: 600;
+	color: #2C241A;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 24rpx;
+}
+.more-btn.data-v-0b2a15ed {
+	font-size: 24rpx;
+	color: #999;
+}
+.empty-chapter.data-v-0b2a15ed, .empty-review.data-v-0b2a15ed {
+	text-align: center;
+	padding: 40rpx;
+	color: #999;
+	font-size: 26rpx;
+}
+.chapter-item.data-v-0b2a15ed {
+	margin-bottom: 20rpx;
+	border-bottom: 2rpx solid #F0E8DC;
+}
+.chapter-header.data-v-0b2a15ed {
+	display: flex;
+	align-items: center;
+	padding: 20rpx 0;
+	gap: 16rpx;
+}
+.chapter-icon.data-v-0b2a15ed {
+	font-size: 24rpx;
+	color: #999;
+}
+.chapter-name.data-v-0b2a15ed {
+	flex: 1;
+	font-size: 28rpx;
+	font-weight: 500;
+	color: #333;
+}
+.chapter-duration.data-v-0b2a15ed {
+	font-size: 22rpx;
+	color: #999;
+}
+.lesson-list.data-v-0b2a15ed {
+	padding-left: 40rpx;
+	padding-bottom: 20rpx;
+}
+.lesson-item.data-v-0b2a15ed {
+	display: flex;
+	align-items: center;
+	padding: 16rpx 0;
+	gap: 16rpx;
+}
+.lesson-icon.data-v-0b2a15ed {
+	font-size: 24rpx;
+}
+.lesson-name.data-v-0b2a15ed {
+	flex: 1;
+	font-size: 26rpx;
+	color: #666;
+}
+.lesson-duration.data-v-0b2a15ed {
+	font-size: 22rpx;
+	color: #999;
+}
+.course-desc.data-v-0b2a15ed {
+	font-size: 26rpx;
+	color: #666;
+	line-height: 1.6;
+}
+.teacher-info.data-v-0b2a15ed {
+	display: flex;
+	gap: 20rpx;
+}
+.teacher-avatar.data-v-0b2a15ed {
+	width: 100rpx;
+	height: 100rpx;
+	border-radius: 50%;
+	background: #E6D5B8;
+	flex-shrink: 0;
+}
+.teacher-detail.data-v-0b2a15ed {
+	flex: 1;
+}
+.teacher-name.data-v-0b2a15ed {
+	font-size: 28rpx;
+	font-weight: 600;
+	color: #333;
+	display: block;
+	margin-bottom: 6rpx;
+}
+.teacher-title.data-v-0b2a15ed {
+	font-size: 22rpx;
+	color: #d4af37;
+	display: block;
+	margin-bottom: 10rpx;
+}
+.teacher-desc.data-v-0b2a15ed {
+	font-size: 24rpx;
+	color: #999;
+	line-height: 1.5;
+}
+.review-list.data-v-0b2a15ed {
+	display: flex;
+	flex-direction: column;
+	gap: 24rpx;
+}
+.review-item.data-v-0b2a15ed {
+	display: flex;
+	gap: 16rpx;
+}
+.review-avatar.data-v-0b2a15ed {
+	width: 60rpx;
+	height: 60rpx;
+	border-radius: 50%;
+	background: #E6D5B8;
+	flex-shrink: 0;
+}
+.review-content.data-v-0b2a15ed {
+	flex: 1;
+}
+.review-name.data-v-0b2a15ed {
+	font-size: 24rpx;
+	font-weight: 500;
+	color: #333;
+	display: block;
+	margin-bottom: 6rpx;
+}
+.review-stars.data-v-0b2a15ed {
+	margin-bottom: 8rpx;
+}
+.review-stars .star.data-v-0b2a15ed {
+	font-size: 24rpx;
+	color: #ffc107;
+}
+.review-text.data-v-0b2a15ed {
+	font-size: 24rpx;
+	color: #666;
+	line-height: 1.5;
+}
+.footer-bar.data-v-0b2a15ed {
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	background: #fff;
+	padding: 16rpx 30rpx;
+	display: flex;
+	align-items: center;
+	gap: 20rpx;
+	box-shadow: 0 -4rpx 16rpx rgba(0,0,0,0.04);
+}
+.collect-btn.data-v-0b2a15ed, .share-btn.data-v-0b2a15ed {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4rpx;
+	padding: 8rpx 16rpx;
+}
+.collect-icon.data-v-0b2a15ed, .share-icon.data-v-0b2a15ed {
+	font-size: 40rpx;
+}
+.collect-text.data-v-0b2a15ed, .share-text.data-v-0b2a15ed {
+	font-size: 20rpx;
+	color: #666;
+}
+.buy-btn.data-v-0b2a15ed {
+	flex: 1;
+	background: #d4af37;
+	color: #fff;
+	border-radius: 48rpx;
+	height: 72rpx;
+	line-height: 72rpx;
+	font-size: 28rpx;
+	margin: 0;
+}
+.buy-btn.data-v-0b2a15ed::after {
+	border: none;
+}
